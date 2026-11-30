@@ -1,25 +1,25 @@
 class KvaultCli < Formula
   desc "KVault command-line client"
   homepage "https://everything.cloud"
-  version "0.14.0"
+  version "0.16.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://get.everything.cloud/kvault/cli/kvault-cli-0.14.0-darwin-amd64.tar.gz"
-      sha256 "b9872a18a2a8bc861cfe0a7874f5161bc43cd211caa275e0660c6a9568467bca"
+      url "https://get.everything.cloud/kvault/cli/kvault-cli-0.16.0-darwin-amd64.tar.gz"
+      sha256 "67125470cf9b1c4a44549f0f21e8cb4c1503f41be901a2861dcae9084da4d6cc"
     else
-      url "https://get.everything.cloud/kvault/cli/kvault-cli-0.14.0-darwin-arm64.tar.gz"
-      sha256 "2f67f24fedeef28fb92ccdd1755150923fdd4c7aace58a05d3472a5cb8f0d5b0"
+      url "https://get.everything.cloud/kvault/cli/kvault-cli-0.16.0-darwin-arm64.tar.gz"
+      sha256 "4f6f009e6d4a1b53e662a756728c0ab9e989506ff5a0ee70906f348debe97dab"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://get.everything.cloud/kvault/cli/kvault-cli-0.14.0-linux-amd64.tar.gz"
-      sha256 "338ab913be678b5c1853ee68d03cc4677ae69e617ce2d8d58fd669c317e083f2"
+      url "https://get.everything.cloud/kvault/cli/kvault-cli-0.16.0-linux-amd64.tar.gz"
+      sha256 "3fe52e217496a292c4263c7dc9d64d4abbf2a4e6281763b2c09d0f530b196a04"
     else
-      url "https://get.everything.cloud/kvault/cli/kvault-cli-0.14.0-linux-arm64.tar.gz"
-      sha256 "f7e8a2500cfebd3a1dd99e4522f897d44b7e2c8b7ee7b6af39adba242a03c5b7"
+      url "https://get.everything.cloud/kvault/cli/kvault-cli-0.16.0-linux-arm64.tar.gz"
+      sha256 "ce3687f29f42ae6ed981317bcd96399633b2b0e9e8a57e91acb1e3fe676a4fc5"
     end
   end
 
