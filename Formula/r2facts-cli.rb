@@ -1,25 +1,25 @@
 class R2factsCli < Formula
   desc "Build, package, sign and publish releases to an R2Facts instance"
   homepage "https://everything.cloud"
-  version "0.7.0"
+  version "0.7.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://get.everything.cloud/r2facts/cli/r2facts-cli-0.7.0-darwin-amd64.tar.gz"
-      sha256 "4c77bd61f80021d2e682e8da48164f201435b12c3bd5b3d5088011f06e775a5f"
+      url "https://get.everything.cloud/r2facts/cli/r2facts-cli-0.7.1-darwin-amd64.tar.gz"
+      sha256 "6259cf48e185a72842b5dc8abd534b278705dd7297e25830539b9608b237957d"
     else
-      url "https://get.everything.cloud/r2facts/cli/r2facts-cli-0.7.0-darwin-arm64.tar.gz"
-      sha256 "ddeee0a1e6748e8cc34afb0a93cb161963b21d8cbd70994c6be710422d2741a3"
+      url "https://get.everything.cloud/r2facts/cli/r2facts-cli-0.7.1-darwin-arm64.tar.gz"
+      sha256 "49f8818d3a26d21219f4cbfea66487fa1c397393942264913e76eda5567698e3"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://get.everything.cloud/r2facts/cli/r2facts-cli-0.7.0-linux-amd64.tar.gz"
-      sha256 "3391794041a8c053654a278787316ab790c535a001b32c2e5cfffdb69fb0816a"
+      url "https://get.everything.cloud/r2facts/cli/r2facts-cli-0.7.1-linux-amd64.tar.gz"
+      sha256 "92bdde460a02922c6e6464e83fb0f374c192fa72a8780cf44ab1a9c3da5b98ad"
     else
-      url "https://get.everything.cloud/r2facts/cli/r2facts-cli-0.7.0-linux-arm64.tar.gz"
-      sha256 "064b252ff2307bae0020fbb70a583c9b7de9869f450792a13f450d43355ac233"
+      url "https://get.everything.cloud/r2facts/cli/r2facts-cli-0.7.1-linux-arm64.tar.gz"
+      sha256 "5b7b4dcd08ad90cd3361532da26cd90a6f4c58df9962e25cef32cf844215b055"
     end
   end
 
