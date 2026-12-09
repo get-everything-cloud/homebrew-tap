@@ -1,26 +1,26 @@
 class ReacksCli < Formula
   desc "ReACKs command-line tool"
-  homepage "https://everything.cloud"
-  version "0.4.1"
+  homepage "https://hsuk.io"
+  version "0.4.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://get.everything.cloud/reacks/cli/reacks-cli-0.4.1-darwin-amd64.tar.gz"
-      sha256 "271be0ad90eb21d17eb64afc72b399a91dfcf0f2251489e9b03a34500a2d376e"
+      url "https://get.hsuk.io/reacks/cli/reacks-cli-0.4.2-darwin-amd64.tar.gz"
+      sha256 "72b1e2fc86033e7d3cca73f0efb45f3aee11f270c5282cd0939f37bad27275f5"
     else
-      url "https://get.everything.cloud/reacks/cli/reacks-cli-0.4.1-darwin-arm64.tar.gz"
-      sha256 "08cb9ceb372c3eda8976d80249e8e0e9547e9dbc38c1c050cf5995c297751e31"
+      url "https://get.hsuk.io/reacks/cli/reacks-cli-0.4.2-darwin-arm64.tar.gz"
+      sha256 "33d35c324c859322925fda61d5a37e27869df04880c2c8482e03f903d453cdeb"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://get.everything.cloud/reacks/cli/reacks-cli-0.4.1-linux-amd64.tar.gz"
-      sha256 "22056e42ebeefbb14f1b9f6d505933a436f7adb130fcf75697b4b4b60562a358"
+      url "https://get.hsuk.io/reacks/cli/reacks-cli-0.4.2-linux-amd64.tar.gz"
+      sha256 "9f2e1a7abae4c50c6d07f49b64f377fe00ebece3f83d8164da3c07608c38fb49"
     else
-      url "https://get.everything.cloud/reacks/cli/reacks-cli-0.4.1-linux-arm64.tar.gz"
-      sha256 "12803e7be2282e8f227d13ea9578584a2bdb84f42c050c2286af6467d18c1e66"
+      url "https://get.hsuk.io/reacks/cli/reacks-cli-0.4.2-linux-arm64.tar.gz"
+      sha256 "3feb4591e8a7b1e7b9158fbfa339d277f6942db97a57e9587bb40d804fa72726"
     end
   end
 
